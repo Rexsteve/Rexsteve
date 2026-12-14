@@ -6,7 +6,7 @@ I build practical software applications that solve real-world problems. My inter
 
 I enjoy turning ideas into functional systems, understanding how things work behind the scenes, and continuously improving the way I build software.
 
-[![Portfolio](https://img.shields.io/badge/stephen-portfolio-rho.vercel.app-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://stephen-portfolio-rho.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://stephen-portfolio-rho.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stephen-otieno-a64294300/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:stephen.ochiengofficial@gmail.com)
 
